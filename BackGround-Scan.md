@@ -26,3 +26,14 @@ $config['backGroundScan'][2] = array("network" => "192.168.98.0/24",
 ```
 Pensez à incrémenter l'indice du tableau
 $config['backGroundScan'][**2**]
+
+***
+Créer un fichier de cron :
+``` 
+vi /etc/cron.d/OpenCentreonDiscovery
+```
+son contenu : 
+```
+ */5  *  *  *  * apache /opt/rh/rh-php72/root/bin/php -q /usr/share/discovery/backGroundScan.php
+```
+Dans ce cas on lance la tache de découverte d'hôtes toutes les 5 minutes
