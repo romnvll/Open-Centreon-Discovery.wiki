@@ -37,3 +37,15 @@ son contenu :
  */5  *  *  *  * apache /opt/rh/rh-php72/root/bin/php -q /usr/share/discovery/backGroundScan.php
 ```
 Dans ce cas on lance la tache de découverte d'hôtes toutes les 5 minutes
+
+___
+
+Sur la page d'OpenCentreonDiscovery : 
+![](https://user-images.githubusercontent.com/1440006/109009915-70473000-76af-11eb-9919-789282084c43.png)
+
+Patientez que le premier cron se lance ...
+Puis actualiser la page : 
+![image](https://user-images.githubusercontent.com/1440006/109010167-c1efba80-76af-11eb-853d-634ec94aa233.png)
+Le scan a détecté les machines non saisies !
+
+Cliquez sur Go, et commencez l'import dans centreon :)
