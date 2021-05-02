@@ -1,7 +1,5 @@
 # Open Centreon Discovery
-Projet de découverte automatique pour centreon testé sur CES 19.10.
-
-ATTENTION, c'est un programme en version très beta!!!
+Projet de découverte automatique pour centreon testé sur CES 20.10.
 
 Pour le moment, ce programme fonctionne uniquement pour une solution centreon CES avec plusieurs pollers
 
