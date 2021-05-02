@@ -127,10 +127,10 @@ On cron le fichier
 
 cat /etc/cron.d/OpenCentreonDiscovery
 
- */5  *  *  *  * apache /opt/rh/rh-php72/root/bin/php -q /usr/share/discovery/backGroundScan.php
+ */30  *  *  *  * apache /opt/rh/rh-php72/root/bin/php -q /usr/share/discovery/backGroundScan.php
 
 
-  5  *  *  *  * root /opt/rh/rh-php72/root/bin/php /usr/share/discovery/backGroundScan.php
+Pour un scan toutes les 30 minutes
 
 
 
