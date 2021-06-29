@@ -92,6 +92,8 @@ Copier les fichiers
 
 	cd Open-Centreon-Discovery
 	cp -r * /usr/share/discovery
+	cp config.php.example config.php
+
 
 Le fichier config.php devra contenir login/mdp de votre plateforme CES
 
