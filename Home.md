@@ -16,7 +16,7 @@ git
 
 récupération du dépôt
 
-	`git clone https://github.com/romnvll/Open-Centreon-Discovery.git`
+	git clone https://github.com/romnvll/Open-Centreon-Discovery.git
 
 **Modification apache pour CentOS**
 
