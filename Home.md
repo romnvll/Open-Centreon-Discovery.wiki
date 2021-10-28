@@ -11,13 +11,12 @@ git
 
 ### mode opératoire
 
-création dossier discovery
 
-	mkdir /usr/share/discovery
+	cd /usr/share/
 
 récupération du dépôt
 
-	git clone https://github.com/romnvll/Open-Centreon-Discovery.git
+	`git clone https://github.com/romnvll/Open-Centreon-Discovery.git`
 
 **Modification apache pour CentOS**
 
