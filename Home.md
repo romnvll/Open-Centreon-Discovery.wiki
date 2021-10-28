@@ -23,12 +23,12 @@ récupération du dépôt
 créer le fichier /opt/rh/httpd24/root/etc/httpd/conf.d/discovery.conf :
 
 	###########################################
-	Alias /discovery /usr/share/discovery/
-	<LocationMatch ^/discovery/(.*\.php(/.*)?)$>
-   		ProxyPassMatch fcgi://127.0.0.1:9043/usr/share/discovery/$1 timeout=1800
+	Alias /Open-Centreon-Discovery /usr/share/Open-Centreon-Discovery/
+	<LocationMatch ^/Open-Centreon-Discovery/(.*\.php(/.*)?)$>
+   		ProxyPassMatch fcgi://127.0.0.1:9043/usr/share/Open-Centreon-Discovery/$1 timeout=1800
 	</LocationMatch>
 	ProxyTimeout 300
-	<Directory "/usr/share/discovery">
+	<Directory "/usr/share/Open-Centreon-Discovery">
     	DirectoryIndex index.php
     	Options Indexes
     	AllowOverride all
@@ -43,7 +43,7 @@ créer le fichier /opt/rh/httpd24/root/etc/httpd/conf.d/discovery.conf :
 	</Directory>
 
 
-	RedirectMatch ^/$ /discovery
+	RedirectMatch ^/$ /Open-Centreon-Discovery
 	###########################################
 
 adapter le port 904x en fonction de votre configuration, doit être identique à fpm
@@ -57,12 +57,12 @@ systemctl restart httpd24-httpd
 créer le fichier /etc/apache2/conf-available/discovery.conf :
 
 	###########################################
-	Alias /discovery /usr/share/discovery/
+	Alias /discovery /usr/share/Open-Centreon-Discovery/
 	<LocationMatch ^/discovery/(.*\.php(/.*)?)$>
-   		ProxyPassMatch fcgi://127.0.0.1:9042/usr/share/discovery/$1 timeout=1800
+   		ProxyPassMatch fcgi://127.0.0.1:9042/usr/share/Open-Centreon-Discovery/$1 timeout=1800
 	</LocationMatch>
 	ProxyTimeout 300
-	<Directory "/usr/share/discovery">
+	<Directory "/usr/share/Open-Centreon-Discovery">
     	DirectoryIndex index.php
     	Options Indexes
     	AllowOverride all
@@ -77,20 +77,17 @@ créer le fichier /etc/apache2/conf-available/discovery.conf :
 	</Directory>
 
 
-	RedirectMatch ^/$ /discovery
+	RedirectMatch ^/$ /Open-Centreon-Discovery
 	###########################################
 
 adapter le port 904x en fonction de votre configuration, doit être identique à fpm
 
 activer la configuration et relancer apache
 
-	a2enconf discovery
+	a2enconf Open-Centreon-Discovery
 	systemctl reload apache2
 
-Copier les fichiers 
-
-	cd Open-Centreon-Discovery
-	cp -r * /usr/share/discovery
+Creation du fichier de configuration
 	cp config.php.example config.php
 
 
