@@ -49,22 +49,22 @@ créer le fichier /opt/rh/httpd24/root/etc/httpd/conf.d/discovery.conf :
 creer le fichier /etc/opt/rh/rh-php73/php-fpm.d/discovery.conf
 
 	###########################################
-Configuration de FPM
-[discovery]
-user = apache
-group = apache
-listen = 127.0.0.1:9044
-listen.allowed_clients = 127.0.0.1
-pm = ondemand
-pm.max_children = 30
-pm.process_idle_timeout = 10s
-pm.max_requests = 500
-rlimit_files = 4096
-php_admin_value[error_log] = /var/opt/rh/rh-php73/log/php-fpm/discovery-error.log
-php_admin_flag[log_errors] = on
-php_value[session.save_handler] = files
-php_value[session.save_path]    = /var/opt/rh/rh-php73/lib/php/session
-php_value[soap.wsdl_cache_dir]  = /var/opt/rh/rh-php73/lib/php/wsdlcache
+	Configuration de FPM
+	[discovery]
+	user = apache
+	group = apache
+	listen = 127.0.0.1:9044
+	listen.allowed_clients = 127.0.0.1
+	pm = ondemand
+	pm.max_children = 30
+	pm.process_idle_timeout = 10s
+	pm.max_requests = 500
+	rlimit_files = 4096
+	php_admin_value[error_log] = /var/opt/rh/rh-php73/log/php-fpm/discovery-error.log
+	php_admin_flag[log_errors] = on
+	php_value[session.save_handler] = files
+	php_value[session.save_path]    = /var/opt/rh/rh-php73/lib/php/session
+	php_value[soap.wsdl_cache_dir]  = /var/opt/rh/rh-php73/lib/php/wsdlcache
 	###########################################
 
 relancer apache
