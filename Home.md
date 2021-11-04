@@ -25,7 +25,7 @@ créer le fichier /opt/rh/httpd24/root/etc/httpd/conf.d/discovery.conf :
 	###########################################
 	Alias /Open-Centreon-Discovery /usr/share/Open-Centreon-Discovery/
 	<LocationMatch ^/Open-Centreon-Discovery/(.*\.php(/.*)?)$>
-   		ProxyPassMatch fcgi://127.0.0.1:9043/usr/share/Open-Centreon-Discovery/$1 timeout=1800
+   		ProxyPassMatch fcgi://127.0.0.1:9044/usr/share/Open-Centreon-Discovery/$1 timeout=1800
 	</LocationMatch>
 	ProxyTimeout 300
 	<Directory "/usr/share/Open-Centreon-Discovery">
