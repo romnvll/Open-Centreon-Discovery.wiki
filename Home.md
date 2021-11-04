@@ -45,8 +45,8 @@ créer le fichier /opt/rh/httpd24/root/etc/httpd/conf.d/discovery.conf :
 
 	RedirectMatch ^/$ /Open-Centreon-Discovery
 	###########################################
-/etc/opt/rh/rh-php73/php-fpm.d/discovery.conf
-
+creer le fichier /etc/opt/rh/rh-php73/php-fpm.d/discovery.conf
+	###########################################
 Configuration de FPM
 [discovery]
 user = apache
@@ -63,7 +63,7 @@ php_admin_flag[log_errors] = on
 php_value[session.save_handler] = files
 php_value[session.save_path]    = /var/opt/rh/rh-php73/lib/php/session
 php_value[soap.wsdl_cache_dir]  = /var/opt/rh/rh-php73/lib/php/wsdlcache
-
+	###########################################
 
 relancer apache
 
