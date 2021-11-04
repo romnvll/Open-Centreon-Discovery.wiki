@@ -45,7 +45,9 @@ créer le fichier /opt/rh/httpd24/root/etc/httpd/conf.d/discovery.conf :
 
 	RedirectMatch ^/$ /Open-Centreon-Discovery
 	###########################################
+
 creer le fichier /etc/opt/rh/rh-php73/php-fpm.d/discovery.conf
+
 	###########################################
 Configuration de FPM
 [discovery]
