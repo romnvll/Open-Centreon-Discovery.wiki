@@ -45,12 +45,11 @@ créer le fichier /opt/rh/httpd24/root/etc/httpd/conf.d/discovery.conf :
 
 	RedirectMatch ^/$ /Open-Centreon-Discovery
 	###########################################
-
+Configuration de FPM
 creer le fichier /etc/opt/rh/rh-php7x/php-fpm.d/discovery.conf
 
 	###########################################
-	Configuration de FPM
-	[discovery]
+	[Open-Centreon-Discovery]
 	user = apache
 	group = apache
 	listen = 127.0.0.1:9044
