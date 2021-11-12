@@ -67,9 +67,10 @@ creer le fichier /etc/opt/rh/rh-php7x/php-fpm.d/discovery.conf
 	php_value[soap.wsdl_cache_dir]  = /var/opt/rh/rh-php7x/lib/php/wsdlcache
 	###########################################
 
-relancer apache
+relancer apache et php
 
 systemctl restart httpd24-httpd
+systemctl restart rh-php73-php-fpm
 
 **Modification apache pour Debian**
 
