@@ -48,7 +48,7 @@ créer le fichier /opt/rh/httpd24/root/etc/httpd/conf.d/discovery.conf :
 Configuration de FPM
 creer le fichier /etc/opt/rh/rh-php7x/php-fpm.d/discovery.conf
 
-	###########################################
+	
 	[Open-Centreon-Discovery]
 	user = apache
 	group = apache
@@ -64,7 +64,7 @@ creer le fichier /etc/opt/rh/rh-php7x/php-fpm.d/discovery.conf
 	php_value[session.save_handler] = files
 	php_value[session.save_path]    = /var/opt/rh/rh-php7x/lib/php/session
 	php_value[soap.wsdl_cache_dir]  = /var/opt/rh/rh-php7x/lib/php/wsdlcache
-	###########################################
+	
 
 relancer apache et php
 	
