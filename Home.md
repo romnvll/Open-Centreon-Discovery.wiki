@@ -68,9 +68,11 @@ creer le fichier /etc/opt/rh/rh-php7x/php-fpm.d/discovery.conf
 	###########################################
 
 relancer apache et php
+	
+	systemctl restart httpd24-httpd
 
-systemctl restart httpd24-httpd
-systemctl restart rh-php73-php-fpm
+	systemctl restart rh-php73-php-fpm
+
 
 **Modification apache pour Debian**
 
