@@ -149,7 +149,7 @@ On cron le fichier
 
 cat /etc/cron.d/OpenCentreonDiscovery
 
- */30  *  *  *  * apache /opt/rh/rh-php72/root/bin/php -q /usr/share/discovery/backGroundScan.php
+ */30  *  *  *  * apache /opt/rh/rh-php72/root/bin/php -q /usr/share/Open-Centreon-Discovery/backGroundScan.php
 
 
 Pour un scan toutes les 30 minutes
