@@ -72,6 +72,11 @@ relancer apache et php
 
 	systemctl restart rh-php73-php-fpm
 
+Configuration d'Open-Centreon-Discovery
+`/usr/share/Open-Centreon-Discovery`
+ `cp config.php.example config.php`
+
+
 
 **Modification apache pour Debian**
 
