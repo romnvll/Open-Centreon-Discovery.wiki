@@ -45,9 +45,15 @@ créer le fichier /opt/rh/httpd24/root/etc/httpd/conf.d/discovery.conf :
 
 	RedirectMatch ^/$ /Open-Centreon-Discovery
 	###########################################
-Configuration de FPM
-creer le fichier /etc/opt/rh/rh-php7x/php-fpm.d/discovery.conf
+**Centreon 21.04**
 
+Configuration de FPM création du fichier
+
+/etc/opt/rh/rh-php7x/php-fpm.d/discovery.conf
+
+**Centreon 21.10**
+
+/etc/php-fpm.d/discovery.conf
 	
 	[Open-Centreon-Discovery]
 	user = apache
@@ -68,9 +74,17 @@ creer le fichier /etc/opt/rh/rh-php7x/php-fpm.d/discovery.conf
 
 relancer apache et php
 	
+**Centreon 21.04**
+
 	systemctl restart httpd24-httpd
 
 	systemctl restart rh-php73-php-fpm
+
+**Centreon 21.10**
+
+	systemctl restart httpd24-httpd
+
+	systemctl restart php-fpm
 
 Configuration d'Open-Centreon-Discovery
 `/usr/share/Open-Centreon-Discovery`
