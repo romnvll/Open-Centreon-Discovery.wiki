@@ -1,3 +1,6 @@
+<img src="https://user-images.githubusercontent.com/1440006/165948293-2065f2aa-d6ee-4b88-9cef-1c5943f966cf.png" alt="Nagvis" width="250"/>
+
+
 ## Installation des dépendances
 ```
 yum install php-gd php-mbstring php-pdo graphviz graphviz-graphs perl-GraphViz graphviz-doc rsync wget git -y
@@ -16,6 +19,7 @@ cd nagvis-1.9.25
 ```
 
 ## Installation du backend Centreon
+
 ```
 cd /usr/local/src
 git clone https://github.com/centreon/centreon-nagvis-backend.git
@@ -86,3 +90,4 @@ systemctl restart httpd24-httpd
 systemctl restart rh-php73-php-fpm
 
 ```
+
