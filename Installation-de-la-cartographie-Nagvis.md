@@ -26,13 +26,13 @@ git clone https://github.com/centreon/centreon-nagvis-backend.git
 mv centreon-nagvis-backend/GlobalBackendcentreonbroker.php /usr/share/nagvis/share/server/core/classes/
 chown apache:apache /usr/share/nagvis/share/server/core/classes/GlobalBackendcentreonbroker.php
 chmod 664 /usr/share/nagvis/share/server/core/classes/GlobalBackendcentreonbroker.php
-
 ```
 ## Configuration d'apache pour nagvis
 
 ```
 vi /opt/rh/httpd24/root/etc/httpd/conf.d/nagvis.conf
 ```
+
 ```
 # NagVis Apache2 sample configuration file
 #
@@ -59,9 +59,11 @@ RedirectMatch ^/$ /nagvis
 
 ```
 ## Configuration php-fpm pour nagvis
-```
+
+
 ```
 vi /etc/opt/rh/rh-php73/php-fpm.d/nagvis.conf
+```
 ```
 [nagvis]
 user = apache
