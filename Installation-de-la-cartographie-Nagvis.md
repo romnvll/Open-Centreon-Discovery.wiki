@@ -60,6 +60,9 @@ RedirectMatch ^/$ /nagvis
 ```
 ## Configuration php-fpm pour nagvis
 ```
+```
+vi /etc/opt/rh/rh-php73/php-fpm.d/nagvis.conf
+```
 [nagvis]
 user = apache
 group = apache
