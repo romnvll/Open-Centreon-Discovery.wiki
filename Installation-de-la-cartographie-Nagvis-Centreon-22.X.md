@@ -30,7 +30,7 @@ chmod 664 /usr/share/nagvis/share/server/core/classes/GlobalBackendcentreonbroke
 ## Configuration d'apache pour nagvis
 
 ```
-vi /opt/rh/httpd24/root/etc/httpd/conf.d/nagvis.conf
+vi /etc/httpd/conf.d/nagvis.conf
 ```
 
 ```
