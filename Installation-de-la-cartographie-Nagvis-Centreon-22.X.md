@@ -15,7 +15,7 @@ cd nagvis-1.9.34
 
 ## Installation de Nagvis
 ```
-./install.sh -q -n /usr/sbin -p /usr/share/nagvis -u apache -g apache -w /opt/rh/httpd24/root/etc/httpd/conf.d -a y 
+./install.sh -q -n /usr/sbin -p /usr/share/nagvis -u apache -g apache -w /etc/httpd/conf.d -a y 
 ```
 
 ## Installation du backend Centreon
