@@ -91,7 +91,7 @@ vi /usr/share/nagvis/share/server/core/classes/GlobalBackendcentreonbroker.php
 
 ## Redémarrage des serveur
 ```
-systemctl restart httpd24-httpd
+systemctl restart httpd
 systemctl restart php-fpm
 
 ```
