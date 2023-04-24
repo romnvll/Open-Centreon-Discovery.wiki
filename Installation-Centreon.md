@@ -130,3 +130,178 @@ systemctl enable gorgoned
 ```
 
 😃 Fin de configuration de Centreon
+
+## Découverte des plugins centreon
+### Qu’est-ce qu’un plugin ?
+>Les plugins sont des programmes compilés ou des scripts (Perl, shell, etc..) qui peuvent être exécutés en ligne de commande pour tester l'état d'un hôte ou d'un service. Centreon utilise le résultat des plugins pour déterminer le statut actuel des hôtes ou services sur le réseau. Vous ne pouvez pas vous passer des plugins. Centreon est inutile sans eux.
+
+### Installation des plugins
+> Installation des prérequis
+```
+yum install git perl net-snmp-perl perl-XML-LibXML perl-JSON perl-libwww-perl perl-XML-XPath perl-Net-Telnet perl-Net-DNS perl-DBI perl-DBD-MySQL perl-DBD-Pg wget gcc cpan -y
+cpan -i Convert::Binary::C
+perl -MCPAN -e "install Date::Manip"
+
+```
+>Clonage des plugins depuis le git
+```
+cd /usr/lib/centreon/plugins
+git clone https://github.com/centreon/centreon-plugins.git
+cd centreon-plugins/src
+chmod +x centreon_plugins.pl
+```
+
+## Découverte des plugins simples
+
+Rendez-vous dans le répertoire /usr/lib64/nagios/plugins/
+
+```
+cd /usr/lib64/nagios/plugins/
+```
+Lancer le programme  check_icmp
+```
+./check_icmp --help
+```
+La commande vous retourne alors la syntaxe à utiliser
+
+![image](https://user-images.githubusercontent.com/1440006/234005347-ab8b500f-09dc-4030-990f-97584aa9875b.png)
+
+-w signifie warning (seuil warning)
+
+-c signifie critical (seuil critique)
+Dans un réseau local, on estime que la valeur RTA (Round Trip Average, le temps de réponse à la commande ping) ne doit pas dépasser 10 ms. 
+
+:pencil2: Exécuter cette commande vers un hôte de la salle en indiquant un seuil warning à 10 ms et critique à 30 ms, et un taux de perte de paquet à 80 % pour warning et 100 % pour le critique.
+
+>Maintenant, voyons de plus près les commandes liées au protocole SNMP.
+>
+>Exemple avec la récupération de la mémoire d’un os linux
+```
+cd /usr/lib/centreon/plugins/centreon-plugins/src
+./centreon_plugins.pl --list-plugin |grep snmp
+```
+Cette commande vous retourne la liste des plugins dans la catégorie protocole 
+Voici le retour :
+
+![image](https://user-images.githubusercontent.com/1440006/234006608-39c67df2-d48d-4b2a-a8e9-19d8d786f0bf.png)
+
+Le plugin se nomme os::linux::snmp::plugin
+
+Pour savoir comment l’utiliser, on va lister ce que ce plugin est capable de faire, on va lister ses modes
+```
+./centreon_plugins.pl --plugin os::linux::snmp::plugin --list-mode
+```
+
+L’argument list-mode affiche les possibilités offertes par le plugin
+
+![image](https://user-images.githubusercontent.com/1440006/234007405-b1bd81a1-8f1b-47ed-93d6-5d848a0079b4.png)
+
+Dans le cas de nos équipements, le mode qui peut nous intéresser, c’est **memory**
+
+La commande commence à prendre forme 
+```
+./centreon_plugins.pl --plugin --plugin os::linux::snmp::plugin --mode memory
+```
+**Mais c’est encore insuffisant !!!**
+Il nous manque :
+
+- L’adresse ip de notre équipement
+
+- La communauté
+
+- Une valeur warning
+
+- Une valeur critique
+
+Ces arguments sont disponibles avec l’option --help
+
+```
+./centreon_plugins.pl --plugin os::linux::snmp::plugin --mode memory --help
+```
+Voici un extrait du retour de la commande 
+![image](https://user-images.githubusercontent.com/1440006/234008490-51f00d7a-a430-43dd-98b7-f0dad58a30af.png)
+
+La commande finale ressemble maintenant à :
+
+```
+./centreon_plugins.pl --plugin os::linux::snmp::plugin --mode memory --hostname xxx.xxx.xx.x --snmp-community public --warning-usage-prct 20 --critical-usage-prct 30
+```
+Cet exemple retourne la mémoire utilisée en %
+Donc affiche :
+
+- warning si la mémoire utilisée est supérieur à 20% 
+- critical si la mémoire utilisée est supérieur à 30%
+
+## Configuration des commandes centreon
+
+>Une commande est la définition d’une ligne de commande qui utilise un plugin afin de réaliser une action. 
+>
+>Il est possible d’exécuter cette commande en précisant des arguments.
+
+Il existe deux types de commandes :
+
+- Les commandes de vérification sont utilisées par les ordonnanceurs afin de vérifier le statut d’un hôte ou d’un service.
+- Les commandes de notification sont utilisées par les ordonnanceurs pour alerter les contacts (via mail, SMS...). 
+
+##Configuration d’une commande de vérification d’état d’hôte dans centreon
+
+Une commande de vérification d’état d’hôte, permet de définir l’état d’un hôte.
+
+*Est-ce que mon serveur est UP ou DOWN ?*
+
+Configuration ➡️  commande ➡️ checks ➡️ Add a Command
+![image](https://user-images.githubusercontent.com/1440006/234012092-ba45b249-fc71-4f72-b1c1-2a2aefc2fbe5.png)
+
+Zoom sur Le champ « Command Line » :
+```
+$USER1$/check_icmp -H $HOSTADDRESS$ -w 3000.0,80% -c 5000.0,100% -p 1
+```
+
+save ...
+
+## Configuration d'un hôte sous Centreon
+
+![image](https://user-images.githubusercontent.com/1440006/234012781-d8efd26c-7c8c-4672-8af6-1604ca1883ae.png)
+
+## Configuration des services sous Centreon
+⚠️ ⚠️ TRES IMPORTANT ⚠️ ⚠️ 
+
+>Pensez à créer les commandes avant de configurer vos services !
+>
+>(Rappel : une commande = plugin + arguments)
+>
+>Exemple de commande pour la supervision du CPU d’un serveur linux
+
+>exemples :
+Monitorer le disque C d’un serveur windows
+```
+./centreon_plugins.pl --plugin os::windows::snmp::plugin --mode storage --hostname [IP] --name --storage='C' --regexp --warning-usage 80 --critical-usage 90
+```
+Monitoring de l’uptime
+```
+./centreon_plugins.pl --plugin os::windows::snmp::plugin --mode uptime --hostname [IP]
+```
+
+Monitoring de l’espace / sur linux
+```
+./centreon_plugins.pl --plugin os::linux::snmp::plugin --mode storage --hostname [IP] --name --storage=/ 
+```
+
+Monitoring de la mémoire Windows
+```
+./centreon_plugins.pl --plugin os::windows::snmp::plugin --mode memory --hostname [IP] --warning-memory 20 --critical-memory 90
+```
+
+Passons maintenant à la création de la commande dans centreon :
+
+Déclarations du chemin des plugins :
+
+Configuration ➡️ pollers ➡️ Resources
+
+![image](https://user-images.githubusercontent.com/1440006/234014396-74c93236-84d4-426c-98c2-b48f8c65251e.png)
+
+
+
+
+
+
