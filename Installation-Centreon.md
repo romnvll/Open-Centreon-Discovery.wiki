@@ -15,6 +15,18 @@ Schéma réseau : 3 cartes réseaux
 ![image](https://user-images.githubusercontent.com/1440006/233993005-28d6d795-e12d-4964-8db3-2f9a7aad530a.png)
 ![image](https://user-images.githubusercontent.com/1440006/233993102-0fe5e5a8-ee49-4fd8-9f2b-213d14eea282.png)
 ![image](https://user-images.githubusercontent.com/1440006/233993200-820701d7-2e24-4c09-b9ab-b719a8e915a9.png)
+
+Modifier la MACRO Expression en :
+
+![image](https://user-images.githubusercontent.com/1440006/234015811-aa7b35b4-5bb5-43a8-8c83-f51de991c19b.png)
+
+/usr/lib/centreon/plugins/centreon-plugins/src
+
+Déclaration des commandes sous centreon
+
+![image](https://user-images.githubusercontent.com/1440006/234015885-5408b0b9-ca7a-403c-88ae-0e143fd65f90.png)
+
+
 ![image](https://user-images.githubusercontent.com/1440006/233993281-f0d827ab-4056-4ab3-9c54-701224f854f4.png)
 ![image](https://user-images.githubusercontent.com/1440006/233993344-f7b4d002-c8a3-4efe-9b19-01dce12946d4.png)
 ![image](https://user-images.githubusercontent.com/1440006/233993407-5a2bc2ad-e890-41c3-8075-e924a78ab081.png)
@@ -301,6 +313,91 @@ Configuration ➡️ pollers ➡️ Resources
 ![image](https://user-images.githubusercontent.com/1440006/234014396-74c93236-84d4-426c-98c2-b48f8c65251e.png)
 
 
+### Commandes linux 
+
+>Nom de la commande : check-os-linux-snmp-cpu
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin os::linux::snmp::plugin --mode cpu --hostname $HOSTADDRESS$ --snmp-community $_HOSTSNMPCOMMUNITY$ --snmp-version $_HOSTSNMPVERSION$ --warning-average $_SERVICEWARNING$ --critical-average $_SERVICECRITICAL$
+```
+>Nom de la commande : check-os-linux-snmp-memory
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=memory --warning-usage=$_SERVICEWARNING$ --critical-usage=$_SERVICECRITICAL$ $_HOSTOPTIONV3$ $_SERVICEOPTION$ --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
+```
+>Nom de la commande : check-os-linux-snmp-storage
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=storage --storage=$_SERVICEDISKNAME$ --name --regexp --warning-usage=$_SERVICEWARNING$ --critical-usage=$_SERVICECRITICAL$ $_HOSTOPTIONV3$ $_SERVICEOPTION$ --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
+```
+ 
+>Nom de la commande : check-os-linux-snmp-uptime
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=uptime --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
+```
+>Nom de la commande : check-os-linux-snmp-process
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=processcount  --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-version=$_HOSTSNMPVERSION$ --process-name $_SERVICEPROCESSLIST$ --critical='$_SERVICECRITICALNUMBER$:' --regexp-name –verbose
+```
+>MACRO (SERVICE) PROCESSLIST : 'ssh|snmpd|bind'
+>
+>MACRO (SERVICE) CRITICALNUMBER : Nombre de process a surveiller de la liste exemple : 3
+
+### Commandes Windows 
+> Nom de la commande : check-os-windows-snmp-cpu
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=cpu --warning-average=$_SERVICEWARNING$ --critical-average=$_SERVICECRITICAL$  --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
+```
+>Nom de la commande : check-os-windows-snmp-memory
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=memory --warning-memory=$_SERVICEWARNING$ --critical-memory=$_SERVICECRITICAL$ --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-force-getnext
+```
+>Nom de la commande : check-os-windows-snmp-process
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=processcount  --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-version=$_HOSTSNMPVERSION$ --process-name $_SERVICEPROCESSLIST$ --critical='$_SERVICECRITICALNUMBER$:' --regexp-name –verbose
+```
+
+>Description des macros
+>
+>MACRO (SERVICE) PROCESSLIST : 'RTCSrv.exe|MRASSvc.exe|MediaRelaySvc.exe'
+>
+>MACRO (SERVICE) CRITICALNUMBER : Nombre de process à surveiller de la liste exemple : 3
+
+>Nom de la commande : check-os-windows-snmp-storage
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=storage --storage=$_SERVICEDISKNAME$ --name --regexp --warning-usage=$_SERVICEWARNING$ --critical-usage=$_SERVICECRITICAL$ $_HOSTOPTIONV3$ $_SERVICEOPTION$ --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
+```
+>Description des macros
+>
+>MACRO (SERVICE) DISKNAME : '^C'
+>
+>MACRO (SERVICE) WARNING : 80
+>
+>MACRO (SERVICE) CRITICAL : 90
+>
+ 
+>Nom de la commande : check-os-windows-snmp-swap
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=swap --warning=$_SERVICEWARNING$ --critical=$_SERVICECRITICAL$  --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-force-getnext
+```
+>Nom de la commande : check-os-windows-snmp-traffic
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin os::windows::snmp::plugin --mode interfaces --hostname $HOSTADDRESS$ --interface=$_HOSTIFNAME$ --name  --warning-out-traffic=$_HOSTWARNINGOUTRAFF$ --warning-in-traffic=$_HOSTWARNINGINRAFF$ --critical-out-traffic=$_HOSTCRTITICALOUTRAFF$ --critical-in-traffic=$_HOSTCRTITICALINTRAFF$ --oid-filter=ifDesc --oid-display=ifDesc --add-traffic
+```
+>Description des macros
+>
+>MACRO (HOST) IFNAME : 'Adaptateur Ethernet vmxnet3'
+>
+>MACRO (HOST) WARNINGOUTRAFF : Seuil Warning out traf en % ex : 80%
+>
+>MACRO (HOST) WARNINGINRAFF : Seuil Warning in traf en % ex : 80%
+>
+>MACRO (HOST) CRTITICALOUTRAFF : Seuil Critical out traf en % ex : 90%
+>
+>MACRO (HOST) CRTITICALINTRAFF : Seuil Critical in traf en % ex : 90%
+
+### Commande de la Sonde :
+> Nom de la commande : check-apps-temp-akcp
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin hardware::sensors::akcp::snmp::plugin --mode sensors --hostname $HOSTADDRESS$ --snmp-community $_HOSTSNMPCOMMUNITY$ --snmp-version $_HOSTSNMPVERSION$  --warning='temperature,.*,$_HOSTTEMPWARNING$'  --critical='temperature,.*,$_HOSTTEMPCRITICAL$' --component 'temperature' –verbose
+```
 
 
 
