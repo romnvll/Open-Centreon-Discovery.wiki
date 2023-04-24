@@ -75,11 +75,13 @@ relancer apache et php
 
 	systemctl restart php-fpm
 ```
-Configuration d'Open-Centreon-Discovery
-`/usr/share/Open-Centreon-Discovery`
- `cp config.php.example config.php`
+Configuration d'Open-Centreon-Discovery se trouve dans ce repertoire :
 
+```
+cd /usr/share/Open-Centreon-Discovery
 
+cp config.php.example config.php
+```
 
 
 Le fichier config.php devra contenir login/mdp de votre plateforme CES
