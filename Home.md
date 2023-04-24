@@ -1,7 +1,7 @@
 # Open Centreon Discovery
-Projet de découverte automatique pour centreon testé sur CES 20.10.
+Projet de découverte automatique pour centreon.
 
-Pour le moment, ce programme fonctionne uniquement pour une solution centreon CES avec plusieurs pollers
+Pour le moment, ce programme fonctionne uniquement pour une solution centreon CES avec un poller.
 
 ## Installation :
 
@@ -11,13 +11,12 @@ git
 
 ### mode opératoire
 
-
 	cd /usr/share/
 
 récupération du dépôt
-
+```
 	git clone https://github.com/romnvll/Open-Centreon-Discovery.git
-
+```
 **Modification apache pour Oracle linux**
 
 créer le fichier /etc/httpd/conf.d/discovery.conf :
@@ -51,7 +50,7 @@ Configuration de FPM création du fichier
 
 
 > /etc/php-fpm.d/discovery.conf
->
+
 ```	
 	[Open-Centreon-Discovery]
 	user = apache
