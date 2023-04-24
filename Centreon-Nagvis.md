@@ -18,8 +18,25 @@ Schéma réseau : 3 cartes réseaux
 ![image](https://user-images.githubusercontent.com/1440006/233993281-f0d827ab-4056-4ab3-9c54-701224f854f4.png)
 ![image](https://user-images.githubusercontent.com/1440006/233993344-f7b4d002-c8a3-4efe-9b19-01dce12946d4.png)
 ![image](https://user-images.githubusercontent.com/1440006/233993407-5a2bc2ad-e890-41c3-8075-e924a78ab081.png)
+
+***
+
 Mettre root comme mot de passe (ou un mot de passe que vous êtes capable de retenir ;))
+
 Puis « Commencer l’installation »
+
+***
+
+![image](https://user-images.githubusercontent.com/1440006/233993791-ccca3ff2-f6b7-4b5d-828d-57644b9ba3ef.png)
+
+Activez vos cartes réseaux :
+
+Connectez-vous en root puis :
+
+`nmcli con up enp0s3`
+`nmcli con up enp0s8`
+`nmcli con up enp0s9`
+
 
 
 
