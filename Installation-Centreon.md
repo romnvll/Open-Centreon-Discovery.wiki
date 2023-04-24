@@ -400,5 +400,70 @@ $CENTREONPLUGINS$/centreon_plugins.pl --plugin hardware::sensors::akcp::snmp::pl
 ```
 
 
+## Serveur Web :
+>Nom de la commande : check-apps-web-string-present
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin apps::protocols::http::plugin --mode=expected-content --hostname=$HOSTADDRESS$ --expected-string="$_SERVICESTRING$"  --urlpath='$_SERVICEURLPATH$'  --ssl-opt="SSL_verify_mode=SSL_VERIFY_NONE"
+```
+>Description des macros
+>
+>MACRO (SERVICE) STRING : Exemple : Entrez
+>
+>MACRO (SERVICE) URLPATH : Exemple : /monsite
+
+>Nom de la commande : check-apps-web-http-response
+```
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=apps::protocols::http::plugin --mode=response --hostname=$HOSTADDRESS$ --filter-perfdata=time  --ssl-opt="SSL_verify_mode => SSL_VERIFY_NONE"
+```
+
+## Création des modèles de service 
+Maintenant que vous avez créé votre commande de vérification de service, nous allons configurer un service à superviser.
+
+Configuration ➡️  Service ➡️  modèles
+
+> Modèles de services Windows
+- stpl-os-windows-snmp-cpu (alias CPU)
+- stpl-os-windows-snmp-memory (Alias Memory)
+- stpl-os-windows-snmp-process
+- stpl-os-windows-snmp-storage-C
+- stpl-os-windows-snmp-swap
+- stpl-os-windows-snmp-trafic
+- stpl-os-windows-snmp-uptime
+
+> Modèles de services Linux
+
+- stpl-os-linux-snmp-cpu (alias CPU)
+- stpl-os-linux-snmp-memory (alias memory)
+- stpl-os-linux-snmp-process
+- stpl-os-linux-snmp-storage-/
+- stpl-os-linux-snmp-swap
+- stpl-os-linux-snmp-uptime
+
+> Modèle service Web
+
+- stpl-apps-web-http-response
+- stpl-apps-web-http-response
+
+
+> Modèle de service sonde de température
+
+ -stpl-os-akcp-temp
+ 
+
+> Création des modèles d’hôte
+>
+> Et lier les modèles de services
+
+- htpl-os-windows-server 
+- htpl-os-Linux-server
+- htpl-os-akcp-sonde
+- htpl-apps-http-server
+
+>La différence entre un template OS et apps :
+>
+>L’os aura besoin d’être pingé, pas le APPS.
+
+
+ [Cartographie Nagvis](https://github.com/romnvll/Open-Centreon-Discovery/wiki/Installation-de-la-cartographie-Nagvis-Centreon-22.X)
 
 
