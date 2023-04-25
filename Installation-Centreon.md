@@ -396,7 +396,7 @@ $CENTREONPLUGINS$/centreon_plugins.pl --plugin os::windows::snmp::plugin --mode 
 ### Commande de la Sonde :
 > Nom de la commande : check-apps-temp-akcp
 ```
-$CENTREONPLUGINS$/centreon_plugins.pl --plugin hardware::sensors::akcp::snmp::plugin --mode sensors --hostname $HOSTADDRESS$ --snmp-community $_HOSTSNMPCOMMUNITY$ --snmp-version $_HOSTSNMPVERSION$  --warning='temperature,.*,$_HOSTTEMPWARNING$'  --critical='temperature,.*,$_HOSTTEMPCRITICAL$' --component 'temperature' –verbose
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin hardware::sensors::akcp::snmp::plugin --mode sensors --hostname $HOSTADDRESS$ --snmp-community $_HOSTSNMPCOMMUNITY$ --snmp-version $_SERVICESNMPVERSION$  --warning='temperature,.*,$_SERVICETEMPWARNING$'  --critical='temperature,.*,$_HOSTTEMPCRITICAL$' --component 'temperature' –-verbose
 ```
 
 
