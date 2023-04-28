@@ -71,7 +71,7 @@ Configuration de FPM création du fichier
 
 relancer apache et php
 ```	
-	systemctl restart httpd24-httpd
+	systemctl restart httpd
 
 	systemctl restart php-fpm
 ```
