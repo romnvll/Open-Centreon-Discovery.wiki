@@ -11,11 +11,10 @@ git
 
 ### mode opératoire
 
-	cd /usr/share/
-
 récupération du dépôt
 ```
-	git clone https://github.com/romnvll/Open-Centreon-Discovery.git
+cd /usr/share/
+git clone https://github.com/romnvll/Open-Centreon-Discovery.git
 ```
 **Modification apache pour Oracle linux**
 
