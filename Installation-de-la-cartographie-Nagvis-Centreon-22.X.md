@@ -80,8 +80,6 @@ php_admin_flag[log_errors] = on
 php_value[session.save_handler] = files
 php_value[session.save_path]    = /var/lib/php/session
 php_value[soap.wsdl_cache_dir]  = /var/lib/php/wsdlcache
-
-
 ```
 
 ## Ligne 887 Remplacer Mysql par mysqli
@@ -95,9 +93,18 @@ systemctl restart httpd
 systemctl restart php-fpm
 
 ```
-##Configuration de nagvis
-`Sauvegardez ce fichier/usr/share/nagvis/etc/nagvis.ini.php puis effacez le ( et pas l'inverse )`
+## Configuration de nagvis
+Sauvegardez le fichier /usr/share/nagvis/etc/nagvis.ini.php puis effacez le ( et pas l'inverse )
+```
+cp /usr/share/nagvis/etc/nagvis.ini.php /usr/share/nagvis/etc/nagvis.ini.php.old
 
+```
+Effacez le, editez le
+```
+> cp /usr/share/nagvis/etc/nagvis.ini.php
+ nano /usr/share/nagvis/etc/nagvis.ini.php
+```
+Contenu du fichier :
 ```
 ; At delivery everything here is commented out. The default values are set in the NagVis code.
 
