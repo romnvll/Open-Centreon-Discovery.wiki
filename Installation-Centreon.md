@@ -19,9 +19,9 @@ Schéma réseau : 3 cartes réseaux
 Modifier la MACRO Expression en :
 
 ![image](https://user-images.githubusercontent.com/1440006/234015811-aa7b35b4-5bb5-43a8-8c83-f51de991c19b.png)
-
+```
 /usr/lib/centreon/plugins/centreon-plugins/src
-
+```
 Déclaration des commandes sous centreon
 
 ![image](https://user-images.githubusercontent.com/1440006/234015885-5408b0b9-ca7a-403c-88ae-0e143fd65f90.png)
@@ -53,7 +53,7 @@ nmcli con up enp0s9
 ```
 
 ## Installation de Centreon
-###Prérequis
+### Prérequis
 >Ouvrir une session SSH sur l’adresse réseau privé hôte
 
 Installation de l’environnement : (en root)
