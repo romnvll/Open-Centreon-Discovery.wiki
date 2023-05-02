@@ -255,7 +255,7 @@ Il existe deux types de commandes :
 - Les commandes de vérification sont utilisées par les ordonnanceurs afin de vérifier le statut d’un hôte ou d’un service.
 - Les commandes de notification sont utilisées par les ordonnanceurs pour alerter les contacts (via mail, SMS...). 
 
-##Configuration d’une commande de vérification d’état d’hôte dans centreon
+## Configuration d’une commande de vérification d’état d’hôte dans centreon
 
 Une commande de vérification d’état d’hôte, permet de définir l’état d’un hôte.
 
