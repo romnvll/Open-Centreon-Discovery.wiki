@@ -442,7 +442,7 @@ Configuration ➡️  Service ➡️  modèles
 > Modèle service Web
 
 - stpl-apps-web-http-response
-- stpl-apps-web-http-response
+
 
 
 > Modèle de service sonde de température
