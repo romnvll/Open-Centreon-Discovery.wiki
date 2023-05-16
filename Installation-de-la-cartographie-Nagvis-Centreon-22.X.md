@@ -101,7 +101,7 @@ cp /usr/share/nagvis/etc/nagvis.ini.php /usr/share/nagvis/etc/nagvis.ini.php.old
 ```
 Effacez le, editez le
 ```
-> cp /usr/share/nagvis/etc/nagvis.ini.php
+> /usr/share/nagvis/etc/nagvis.ini.php
  nano /usr/share/nagvis/etc/nagvis.ini.php
 ```
 Contenu du fichier :
