@@ -17,10 +17,6 @@ Schéma réseau : 3 cartes réseaux
 ![image](https://user-images.githubusercontent.com/1440006/233993200-820701d7-2e24-4c09-b9ab-b719a8e915a9.png)
 
 
-Déclaration des commandes sous centreon
-
-![image](https://user-images.githubusercontent.com/1440006/234015885-5408b0b9-ca7a-403c-88ae-0e143fd65f90.png)
-
 
 ![image](https://user-images.githubusercontent.com/1440006/233993281-f0d827ab-4056-4ab3-9c54-701224f854f4.png)
 ![image](https://user-images.githubusercontent.com/1440006/233993344-f7b4d002-c8a3-4efe-9b19-01dce12946d4.png)
@@ -313,7 +309,9 @@ Configuration ➡️ pollers ➡️ Resources
 
 ![image](https://user-images.githubusercontent.com/1440006/234014396-74c93236-84d4-426c-98c2-b48f8c65251e.png)
 
+Déclaration des commandes sous centreon
 
+![image](https://user-images.githubusercontent.com/1440006/234015885-5408b0b9-ca7a-403c-88ae-0e143fd65f90.png)
 
 ### Commandes linux 
 
