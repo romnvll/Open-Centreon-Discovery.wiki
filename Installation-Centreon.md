@@ -16,12 +16,7 @@ Schéma réseau : 3 cartes réseaux
 ![image](https://user-images.githubusercontent.com/1440006/233993102-0fe5e5a8-ee49-4fd8-9f2b-213d14eea282.png)
 ![image](https://user-images.githubusercontent.com/1440006/233993200-820701d7-2e24-4c09-b9ab-b719a8e915a9.png)
 
-Modifier la MACRO Expression en :
 
-![image](https://user-images.githubusercontent.com/1440006/234015811-aa7b35b4-5bb5-43a8-8c83-f51de991c19b.png)
-```
-/usr/lib/centreon/plugins/centreon-plugins/src
-```
 Déclaration des commandes sous centreon
 
 ![image](https://user-images.githubusercontent.com/1440006/234015885-5408b0b9-ca7a-403c-88ae-0e143fd65f90.png)
@@ -276,6 +271,12 @@ save ...
 ![image](https://user-images.githubusercontent.com/1440006/234012781-d8efd26c-7c8c-4672-8af6-1604ca1883ae.png)
 
 ## Configuration des services sous Centreon
+Modifier la MACRO Expression en :
+
+![image](https://user-images.githubusercontent.com/1440006/234015811-aa7b35b4-5bb5-43a8-8c83-f51de991c19b.png)
+```
+/usr/lib/centreon/plugins/centreon-plugins/src
+```
 ⚠️ ⚠️ TRES IMPORTANT ⚠️ ⚠️ 
 
 >Pensez à créer les commandes avant de configurer vos services !
@@ -311,6 +312,7 @@ Déclarations du chemin des plugins :
 Configuration ➡️ pollers ➡️ Resources
 
 ![image](https://user-images.githubusercontent.com/1440006/234014396-74c93236-84d4-426c-98c2-b48f8c65251e.png)
+
 
 
 ### Commandes linux 
