@@ -103,7 +103,7 @@ Database user password :  centreon ⚠️ (très important pour la suite !).
 ![image](https://user-images.githubusercontent.com/1440006/234002268-edea856a-d75a-430b-a109-57b807f29431.png)
 
 admin
-Admin@2022!
+Admin@2022!!
 
 Configuration :arrow_right: Pollers :arrow_right: Pollers
 
