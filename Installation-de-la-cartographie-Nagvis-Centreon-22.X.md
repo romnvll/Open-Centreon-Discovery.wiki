@@ -86,7 +86,7 @@ php_value[soap.wsdl_cache_dir]  = /var/lib/php/wsdlcache
 ```
 vi /usr/share/nagvis/share/server/core/classes/GlobalBackendcentreonbroker.php
 ```
-où ( Merci à Arthur P ! )
+ou ( Merci à Arthur P ! )
 ```
 nano +887 /usr/share/nagvis/share/server/core/classes/GlobalBackendcentreonbroker.php
 ```
