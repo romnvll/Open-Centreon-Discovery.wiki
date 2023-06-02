@@ -131,6 +131,10 @@ systemctl enable centreon
 
 systemctl enable gorgoned
 ```
+```
+chown apache:centreon-engine /etc/centreon-engine/*.cfg
+chown apache:centreon-broker /etc/centreon-broker/*.json
+```
 
 😃 Fin de configuration de Centreon
 
