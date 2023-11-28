@@ -1,16 +1,36 @@
 # Installation CES :
+## Schéma réseau : 3 cartes réseaux
 
-## Installation d'oracle linux 8
+![image](https://github.com/romnvll/Open-Centreon-Discovery/assets/1440006/858866f8-0ea7-4391-8876-2d91910ded3c)
 
-[https://yum.oracle.com/ISOS/OracleLinux/OL8/u7/x86\_64/OracleLinux-R8-U7-x86\_64-dvd.iso](https://yum.oracle.com/ISOS/OracleLinux/OL8/u7/x86_64/OracleLinux-R8-U7-x86_64-dvd.iso)
+## Installation Almalinux 8
+AlmaLinux est un système d'exploitation Linux open source et gratuit, qui est un fork de CentOS. Il a été développé en réponse à la décision de Red Hat de changer la direction de CentOS, passant de CentOS Linux, une distribution en aval de Red Hat Enterprise Linux (RHEL), à CentOS Stream, qui se situe en amont (c'est-à-dire, servant de base de développement pour la future version de RHEL).
 
-(Attention 11Go !)
+### Voici quelques points clés concernant AlmaLinux :
 
-Schéma réseau : 3 cartes réseaux
+Origine : AlmaLinux a été lancé par CloudLinux Inc. en réponse au changement de stratégie pour CentOS. Il vise à fournir une alternative directe à CentOS Linux.
 
-<img src="https://user-images.githubusercontent.com/1440006/233989239-3ca34547-9b2c-4637-b01a-e8985c10bba8.png" width="450">
+1. Compatibilité avec RHEL : Tout comme CentOS, AlmaLinux est conçu pour être binairiquement compatible avec RHEL. Cela signifie que les logiciels et applications conçus pour RHEL devraient fonctionner de la même manière sur AlmaLinux.
+1. Communauté et Entreprise : AlmaLinux est soutenu par la communauté et également par CloudLinux, ce qui garantit un certain niveau de stabilité et de soutien professionnel. CloudLinux Inc. a promis de soutenir et de financer le développement d'AlmaLinux pour maintenir sa gratuité et sa disponibilité.
 
-![image](https://user-images.githubusercontent.com/1440006/233992983-0025493f-5226-4760-a653-8af7fd1f1be8.png)
+1. Utilisation : AlmaLinux est adapté pour les serveurs, les centres de données et les environnements cloud. Il est particulièrement pertinent pour ceux qui utilisaient CentOS et qui cherchent une alternative stable et à long terme.
+
+1. Cycle de Vie : Comme RHEL, AlmaLinux a un cycle de vie étendu, ce qui le rend approprié pour les entreprises et les applications où la stabilité et la longévité sont essentielles.
+
+
+
+
+https://repo.almalinux.org/almalinux/9.3/isos/x86_64/AlmaLinux-9.3-x86_64-minimal.iso
+
+
+
+
+![image](https://github.com/romnvll/Open-Centreon-Discovery/assets/1440006/b8f6d60d-0b95-4db3-956d-079de42967b1)
+
+
+
+
+
 
 ![image](https://user-images.githubusercontent.com/1440006/233993005-28d6d795-e12d-4964-8db3-2f9a7aad530a.png)
 ![image](https://user-images.githubusercontent.com/1440006/233993102-0fe5e5a8-ee49-4fd8-9f2b-213d14eea282.png)
