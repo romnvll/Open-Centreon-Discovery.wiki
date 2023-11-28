@@ -23,7 +23,7 @@ cd nagvis-1.9.34
 ```
 cd /usr/local/src
 wget https://raw.githubusercontent.com/romnvll/Open-Centreon-Discovery/master/GlobalBackendcentreonbroker.php
-mv centreon-nagvis-backend/GlobalBackendcentreonbroker.php /usr/share/nagvis/share/server/core/classes/
+mv GlobalBackendcentreonbroker.php /usr/share/nagvis/share/server/core/classes/
 chown apache:apache /usr/share/nagvis/share/server/core/classes/GlobalBackendcentreonbroker.php
 chmod 664 /usr/share/nagvis/share/server/core/classes/GlobalBackendcentreonbroker.php
 ```
