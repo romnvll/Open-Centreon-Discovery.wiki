@@ -69,19 +69,9 @@ nmcli con up enp0s9
 
 Installation de l’environnement : (en root)
 
-Installation de mariaDb10.5
->:warning:Cette étape doit être impérativement réalisée.
->
->Vérifiez que cette commande se soit bien déroulée
 
 ```
-curl -LsS https://r.mariadb.com/downloads/mariadb_repo_setup | sudo bash -s -- --os-type=rhel --os-version=8 --mariadb-server-version="mariadb-10.5"
-
-```
-
-
-```
-curl -L -s https://raw.githubusercontent.com/centreon/centreon/22.10.x/centreon/unattended.sh | sh
+curl -L -s https://raw.githubusercontent.com/centreon/centreon/23.10.x/centreon/unattended.sh | sh
 ```
 
 Puis, aller prendre un café :coffee:
