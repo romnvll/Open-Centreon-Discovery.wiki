@@ -20,7 +20,7 @@ Origine : AlmaLinux a été lancé par CloudLinux Inc. en réponse au changement
 
 
 
-https://repo.almalinux.org/almalinux/9.3/isos/x86_64/AlmaLinux-9.3-x86_64-minimal.iso
+https://almalinux.mirrors.ovh.net/9.4/isos/x86_64/AlmaLinux-9-latest-x86_64-minimal.iso
 
 
 
