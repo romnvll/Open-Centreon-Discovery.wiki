@@ -79,7 +79,11 @@ Puis, aller prendre un café :coffee:
 - Relever l’adresse IP du serveur Centreon.
 - Taper cette adresse dans un navigateur de votre machine physique 
 
-![image](https://user-images.githubusercontent.com/1440006/234000046-9be2a5cf-4eea-48b7-8c57-0debeddacf94.png)
+
+
+<img width="641" height="478" alt="image" src="https://github.com/user-attachments/assets/040b847a-7e80-4435-976f-3ddf96199b49" />
+
+
 ![image](https://user-images.githubusercontent.com/1440006/234000075-b4d10290-9d06-4d60-a83f-9789926ac308.png)
 ![image](https://user-images.githubusercontent.com/1440006/234000118-e17b6f13-ba5b-4277-b580-9b969442732f.png)
 ![image](https://user-images.githubusercontent.com/1440006/234000132-e0ba648d-5f84-405c-b529-090c89172ca7.png)
