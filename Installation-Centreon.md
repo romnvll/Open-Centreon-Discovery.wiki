@@ -28,12 +28,13 @@ https://repo.almalinux.org/almalinux/9.6/isos/x86_64/AlmaLinux-9.6-x86_64-dvd.is
 
 
 
+<img width="1272" height="880" alt="image" src="https://github.com/user-attachments/assets/6d2441fd-e9b8-426b-a6ee-32621109c3b4" />
+
+<img width="1086" height="783" alt="image" src="https://github.com/user-attachments/assets/278ed786-c545-4e6b-a2b4-de3a2681c999" />
+
+<img width="1280" height="782" alt="image" src="https://github.com/user-attachments/assets/f4abf78c-f5da-4c95-adc0-7ed908d35bea" />
 
 
-
-![image](https://user-images.githubusercontent.com/1440006/233993005-28d6d795-e12d-4964-8db3-2f9a7aad530a.png)
-![image](https://user-images.githubusercontent.com/1440006/233993102-0fe5e5a8-ee49-4fd8-9f2b-213d14eea282.png)
-![image](https://user-images.githubusercontent.com/1440006/233993200-820701d7-2e24-4c09-b9ab-b719a8e915a9.png)
 
 
 
