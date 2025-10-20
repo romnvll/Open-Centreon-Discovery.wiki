@@ -39,8 +39,7 @@ https://repo.almalinux.org/almalinux/9.6/isos/x86_64/AlmaLinux-9.6-x86_64-dvd.is
 
 
 
-
-![image](https://user-images.githubusercontent.com/1440006/233993407-5a2bc2ad-e890-41c3-8075-e924a78ab081.png)
+<img width="1262" height="770" alt="image" src="https://github.com/user-attachments/assets/2c5c6d2b-5ac3-4a2a-9ca6-1bf5b60a3572" />
 
 ***
 
