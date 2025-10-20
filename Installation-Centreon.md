@@ -26,8 +26,6 @@ https://repo.almalinux.org/almalinux/9.6/isos/x86_64/AlmaLinux-9.6-x86_64-dvd.is
 <img width="641" height="478" alt="image" src="https://github.com/user-attachments/assets/b6e9f754-c58d-4c97-9fea-122b29850f58" />
 
 
-![image](https://github.com/romnvll/Open-Centreon-Discovery/assets/1440006/b8f6d60d-0b95-4db3-956d-079de42967b1)
-
 
 
 
