@@ -9,8 +9,8 @@ yum install php-gd php-mbstring php-pdo graphviz graphviz-graphs perl-GraphViz g
 ```
 cd /usr/local/src
 wget http://www.nagvis.org/share/nagvis-1.9.34.tar.gz
-tar -xvzf nagvis-1.9.34.tar.gz
-cd nagvis-1.9.34
+tar -xvzf nagvis-1.9.47.tar.gz
+cd nagvis-1.9.47
 ```
 
 ## Installation de Nagvis
