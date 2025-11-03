@@ -339,20 +339,20 @@ $CENTREONPLUGINS$/centreon_plugins.pl --plugin os::linux::snmp::plugin --mode cp
 ```
 >Nom de la commande : check-os-linux-snmp-memory
 ```
-$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=memory --warning-usage=$_SERVICEWARNING$ --critical-usage=$_SERVICECRITICAL$ $_HOSTOPTIONV3$ $_SERVICEOPTION$ --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=memory --warning-usage=$_SERVICEWARNING$ --critical-usage=$_SERVICECRITICAL$ $_HOSTOPTIONV3$ $_SERVICEOPTION$ --hostname=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
 ```
 >Nom de la commande : check-os-linux-snmp-storage
 ```
-$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=storage --storage=$_SERVICEDISKNAME$ --name --regexp --warning-usage=$_SERVICEWARNING$ --critical-usage=$_SERVICECRITICAL$ $_HOSTOPTIONV3$ $_SERVICEOPTION$ --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=storage --storage=$_SERVICEDISKNAME$ --name --regexp --warning-usage=$_SERVICEWARNING$ --critical-usage=$_SERVICECRITICAL$ $_HOSTOPTIONV3$ $_SERVICEOPTION$ --hostname=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
 ```
  
 >Nom de la commande : check-os-linux-snmp-uptime
 ```
-$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=uptime --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=uptime --hostname=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
 ```
 >Nom de la commande : check-os-linux-snmp-process
 ```
-$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=processcount  --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-version=$_HOSTSNMPVERSION$ --process-name $_SERVICEPROCESSLIST$ --critical='$_SERVICECRITICALNUMBER$:' --regexp-name –verbose
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=processcount  --hostname=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-version=$_HOSTSNMPVERSION$ --process-name $_SERVICEPROCESSLIST$ --critical='$_SERVICECRITICALNUMBER$:' --regexp-name –verbose
 ```
 >MACRO (SERVICE) PROCESSLIST : 'ssh|snmpd|bind'
 >
@@ -361,15 +361,15 @@ $CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::linux::snmp::plugin --mode=pr
 ### Commandes Windows 
 > Nom de la commande : check-os-windows-snmp-cpu
 ```
-$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=cpu --warning-average=$_SERVICEWARNING$ --critical-average=$_SERVICECRITICAL$  --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=cpu --warning-average=$_SERVICEWARNING$ --critical-average=$_SERVICECRITICAL$  --hostname=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
 ```
 >Nom de la commande : check-os-windows-snmp-memory
 ```
-$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=memory --warning-memory=$_SERVICEWARNING$ --critical-memory=$_SERVICECRITICAL$ --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-force-getnext
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=memory --warning-memory=$_SERVICEWARNING$ --critical-memory=$_SERVICECRITICAL$ --hostname=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-force-getnext
 ```
 >Nom de la commande : check-os-windows-snmp-process
 ```
-$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=processcount  --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-version=$_HOSTSNMPVERSION$ --process-name $_SERVICEPROCESSLIST$ --critical='$_SERVICECRITICALNUMBER$:' --regexp-name –verbose
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=processcount  --hostname=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-version=$_HOSTSNMPVERSION$ --process-name $_SERVICEPROCESSLIST$ --critical='$_SERVICECRITICALNUMBER$:' --regexp-name –verbose
 ```
 
 >Description des macros
@@ -380,7 +380,7 @@ $CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=
 
 >Nom de la commande : check-os-windows-snmp-storage
 ```
-$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=storage --storage=$_SERVICEDISKNAME$ --name --regexp --warning-usage=$_SERVICEWARNING$ --critical-usage=$_SERVICECRITICAL$ $_HOSTOPTIONV3$ $_SERVICEOPTION$ --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=storage --storage=$_SERVICEDISKNAME$ --name --regexp --warning-usage=$_SERVICEWARNING$ --critical-usage=$_SERVICECRITICAL$ $_HOSTOPTIONV3$ $_SERVICEOPTION$ --hostname=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$
 ```
 >Description des macros
 >
@@ -393,7 +393,7 @@ $CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=
  
 >Nom de la commande : check-os-windows-snmp-swap
 ```
-$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=swap --warning=$_SERVICEWARNING$ --critical=$_SERVICECRITICAL$  --host=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-force-getnext
+$CENTREONPLUGINS$/centreon_plugins.pl --plugin=os::windows::snmp::plugin --mode=swap --warning=$_SERVICEWARNING$ --critical=$_SERVICECRITICAL$  --hostname=$HOSTADDRESS$ --snmp-version=$_HOSTSNMPVERSION$ --snmp-community=$_HOSTSNMPCOMMUNITY$ --snmp-force-getnext
 ```
 >Nom de la commande : check-os-windows-snmp-traffic
 ```
