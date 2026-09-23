@@ -8,9 +8,9 @@ yum install php-gd php-mbstring php-pdo graphviz graphviz-graphs perl-GraphViz g
 ## Téléchargement de nagvis
 ```
 cd /usr/local/src
-wget http://www.nagvis.org/share/nagvis-1.9.47.tar.gz
-tar -xvzf nagvis-1.9.47.tar.gz
-cd nagvis-1.9.47
+wget https://github.com/NagVis/nagvis/releases/download/nagvis-1.9.49/nagvis-1.9.49.tar.gz
+tar -xvzf nagvis-1.9.49.tar.gz
+cd nagvis-1.9.49
 ```
 
 ## Installation de Nagvis
@@ -81,19 +81,26 @@ php_value[session.save_handler] = files
 php_value[session.save_path]    = /var/lib/php/session
 php_value[soap.wsdl_cache_dir]  = /var/lib/php/wsdlcache
 ```
+```
+systemctl edit php-fpm
+### Editing /etc/systemd/system/php-fpm.service.d/override.conf
+### Anything between here and the comment below will become the new contents of the file
 
-## Ligne 887 Remplacer Mysql par mysqli
+[Service]
+LimitNOFILE=4096
+ProtectSystem=true
+ReadWritePaths=/usr/share/nagvis/var/tmpl/compile/
+ReadWritePaths=/usr/share/nagvis/var/tmpl/cache/
+ReadWritePaths=/usr/share/nagvis/var/
+ReadWritePaths=/usr/share/nagvis/etc/
+
 ```
-vi /usr/share/nagvis/share/server/core/classes/GlobalBackendcentreonbroker.php
-```
-ou ( Merci à Arthur P ! )
-```
-nano +887 /usr/share/nagvis/share/server/core/classes/GlobalBackendcentreonbroker.php
-```
+
 ## Redémarrage des serveur
 ```
 systemctl restart httpd
 systemctl restart php-fpm
+systemctl daemon-reload
 
 ```
 ## Configuration de nagvis
