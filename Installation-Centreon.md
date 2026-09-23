@@ -70,8 +70,8 @@ nmcli con up enp0s9
 Installation de l’environnement : (en root)
 
 
-```
-curl -L -s https://raw.githubusercontent.com/centreon/centreon/25.10-latest/centreon/unattended.sh | sh```
+``
+curl -L -s https://raw.githubusercontent.com/centreon/centreon/25.10-latest/centreon/unattended.sh | sh``
 
 Puis, aller prendre un café :coffee:
 
