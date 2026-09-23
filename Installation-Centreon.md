@@ -19,12 +19,6 @@ Origine : AlmaLinux a été lancé par CloudLinux Inc. en réponse au changement
 
 
 
-
-Configuration :arrow_right: Pollers :arrow_right: Pollers
-
-![image](https://user-images.githubusercontent.com/1440006/234002634-0961b707-9968-4fe3-880b-c0ca279cb7a7.png)
-
-
 > On relance les services
 ```
 sudo -i
@@ -35,10 +29,22 @@ su - centreon
 /bin/php /usr/share/centreon/cron/centreon-partitioning.php
 exit
 systemctl restart cbd centengine gorgoned
+chmod 666 /etc/centreon/centreon_vmware.json
 
 ```
 
+Suppression des hotes
+<img width="1425" height="501" alt="Capture d&#39;écran 2026-09-23 150114" src="https://github.com/user-attachments/assets/3db6b470-3264-4163-8a4d-c0783c6806fe" />
 
+Supression des services
+<img width="1908" height="876" alt="Capture d&#39;écran 2026-09-23 145921" src="https://github.com/user-attachments/assets/f45978c8-cf2e-4616-b273-9207be3799ae" />
+Supression des templates de services
+<img width="1774" height="799" alt="Capture d&#39;écran 2026-09-23 145643" src="https://github.com/user-attachments/assets/02af3387-373d-4ffc-a49f-52abd06bd66e" />
+Supression des templates d'hôtes
+<img width="1815" height="813" alt="Capture d&#39;écran 2026-09-23 145533" src="https://github.com/user-attachments/assets/80d57a1f-cc52-49a8-8333-9476fda27493" />
+
+Poller--> configure poller --> Export configuration
+<img width="1032" height="545" alt="Capture d&#39;écran 2026-09-23 150326" src="https://github.com/user-attachments/assets/d421051a-aa59-471b-b51e-4d8b5335b8f6" />
 
 😃 Fin de configuration de Centreon
 
