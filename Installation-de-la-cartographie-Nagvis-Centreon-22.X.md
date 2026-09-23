@@ -202,7 +202,7 @@ dbhost="localhost"
 dbport=3306 
 dbname="centreon_storage" 
 dbuser="centreon" 
-dbpass="centreon" 
+dbpass="d*e1*AR6Q2!?vEt8" 
 dbinstancename="default"
 
 htmlcgi="/centreon" 
