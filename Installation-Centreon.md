@@ -20,11 +20,6 @@ Origine : AlmaLinux a été lancé par CloudLinux Inc. en réponse au changement
 
 
 
-
-
-admin
-Admin@2022!!
-
 Configuration :arrow_right: Pollers :arrow_right: Pollers
 
 ![image](https://user-images.githubusercontent.com/1440006/234002634-0961b707-9968-4fe3-880b-c0ca279cb7a7.png)
@@ -32,29 +27,18 @@ Configuration :arrow_right: Pollers :arrow_right: Pollers
 
 > On relance les services
 ```
-systemctl start cbd
+sudo -i
+timedatectl set-timezone Europe/Paris
+systemctl restart php-fpm
+hostnamectl set-hostname SupervisionJosé
+su - centreon
+/bin/php /usr/share/centreon/cron/centreon-partitioning.php
+exit
+systemctl restart cbd centengine gorgoned
 
-systemctl start gorgoned
-
-systemctl start centreontrapd
 ```
 
->Puis il faut lancer ces services au démarrage
-```
-systemctl enable centreontrapd
 
-systemctl enable cbd
-
-systemctl enable centengine
-
-systemctl enable centreon
-
-systemctl enable gorgoned
-```
-```
-chown apache:centreon-engine /etc/centreon-engine/*.cfg
-chown apache:centreon-broker /etc/centreon-broker/*.json
-```
 
 😃 Fin de configuration de Centreon
 
