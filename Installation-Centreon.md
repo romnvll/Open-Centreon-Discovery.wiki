@@ -31,6 +31,10 @@ exit
 systemctl restart cbd centengine gorgoned
 chmod 666 /etc/centreon/centreon_vmware.json
 
+mysql -u centreon -p centreon
+d*e1*AR6Q2!?vEt8
+DELETE FROM command WHERE command_locked = 1;
+
 ```
 
 Suppression des hotes
