@@ -31,9 +31,7 @@ exit
 systemctl restart cbd centengine gorgoned
 chmod 666 /etc/centreon/centreon_vmware.json
 
-mysql -u centreon -p centreon
-d*e1*AR6Q2!?vEt8
-DELETE FROM command WHERE command_locked = 1;
+
 
 ```
 
@@ -49,6 +47,12 @@ Supression des templates d'hôtes
 
 Poller--> configure poller --> Export configuration
 <img width="1032" height="545" alt="Capture d&#39;écran 2026-09-23 150326" src="https://github.com/user-attachments/assets/d421051a-aa59-471b-b51e-4d8b5335b8f6" />
+
+```
+mysql -u centreon -p centreon
+d*e1*AR6Q2!?vEt8
+DELETE FROM command WHERE command_locked = 1;
+```
 
 😃 Fin de configuration de Centreon
 
