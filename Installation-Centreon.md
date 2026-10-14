@@ -17,7 +17,9 @@ Origine : AlmaLinux a été lancé par CloudLinux Inc. en réponse au changement
 
 1. Cycle de Vie : Comme RHEL, AlmaLinux a un cycle de vie étendu, ce qui le rend approprié pour les entreprises et les applications où la stabilité et la longévité sont essentielles.
 
+## Téléchargez la VM :
 
+`\\srvfiles2\Supervision Réseaux\centreon-vbox-vm-25.10-20260900.alma9.zip`
 
 > On relance les services
 ```
