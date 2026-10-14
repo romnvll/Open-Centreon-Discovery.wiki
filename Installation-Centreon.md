@@ -50,6 +50,9 @@ Supression des templates d'hôtes
 Poller--> configure poller --> Export configuration
 <img width="1032" height="545" alt="Capture d&#39;écran 2026-09-23 150326" src="https://github.com/user-attachments/assets/d421051a-aa59-471b-b51e-4d8b5335b8f6" />
 
+## Récupérer le mot de passe de votre instance SQL:
+`cat /etc/centreon/centreon.conf.php`
+
 ```
 mysql -u centreon -p centreon
 d*e1*AR6Q2!?vEt8
