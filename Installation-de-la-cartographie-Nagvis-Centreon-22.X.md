@@ -209,7 +209,7 @@ htmlcgi="/centreon"
 [states]
 
 ```
-##Installation de RawNumber.
+## Installation de RawNumber.
 Petit gadget permettant d’afficher un chiffre dans nagvis.
 
 yum install wget unzip
