@@ -194,6 +194,12 @@ save ...
 ![image](https://user-images.githubusercontent.com/1440006/234012781-d8efd26c-7c8c-4672-8af6-1604ca1883ae.png)
 
 ## Configuration des services sous Centreon
+
+Déclarations du chemin des plugins :
+
+Configuration ➡️ pollers ➡️ Resources
+
+![image](https://user-images.githubusercontent.com/1440006/234014396-74c93236-84d4-426c-98c2-b48f8c65251e.png)
 Modifier la MACRO Expression en :
 
 ![image](https://user-images.githubusercontent.com/1440006/234015811-aa7b35b4-5bb5-43a8-8c83-f51de991c19b.png)
@@ -230,11 +236,7 @@ Monitoring de la mémoire Windows
 
 Passons maintenant à la création de la commande dans centreon :
 
-Déclarations du chemin des plugins :
 
-Configuration ➡️ pollers ➡️ Resources
-
-![image](https://user-images.githubusercontent.com/1440006/234014396-74c93236-84d4-426c-98c2-b48f8c65251e.png)
 
 Déclaration des commandes sous centreon
 
