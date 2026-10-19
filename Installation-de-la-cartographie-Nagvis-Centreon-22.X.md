@@ -209,3 +209,11 @@ htmlcgi="/centreon"
 [states]
 
 ```
+##Installation de RawNumber.
+Petit gadget permettant d’afficher un chiffre dans nagvis.
+
+yum install wget unzip
+cd /usr/share/nagvis/share/userfiles/gadgets/
+wget https://cwispy.com/wp-content/uploads/2014/09/rawNumbers.zip
+unzip rawNumbers.zip
+
